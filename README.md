@@ -86,3 +86,7 @@ src/
 ## License
 
 ISC, as declared in `package.json`.
+
+---
+
+Create with ❤️ Love
